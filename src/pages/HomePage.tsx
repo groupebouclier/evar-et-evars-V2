@@ -69,15 +69,15 @@ export function HomePage({ onNavigate, onOpenLevel }: HomePageProps) {
               initial={{ opacity: 0, scale: 0.98 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.65, ease: EASE_OUT, delay: 0.08 }}
-              className="lg:col-span-6 relative rounded-xl overflow-hidden border border-white/8 min-h-[280px] lg:min-h-[420px]"
+              className="lg:col-span-6 relative rounded-xl overflow-hidden border border-white/10 bg-[#000000] flex items-center justify-center min-h-[320px] lg:min-h-[440px] p-6 sm:p-8 pb-14"
             >
               <img
                 src={IMAGES.hero}
-                alt="Composition artistique symbolisant le lien, l'écoute et la bienveillance"
+                alt="Blason du Groupe Bouclier — Laudare, Benedicere, Praedicare"
                 referrerPolicy="no-referrer"
-                className="w-full h-full object-cover"
+                className="w-full h-full max-h-[380px] object-contain"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0B0E14]/70 via-transparent to-transparent" />
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#000000] via-[#000000]/70 to-transparent" />
               <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between text-xs text-[#E2E8F0]">
                 <span>Petite section à la 3ème</span>
                 <span className="text-[#CBD5E1] tabular-nums">Programmes officiels 2025</span>

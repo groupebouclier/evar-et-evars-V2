@@ -1,5 +1,5 @@
 import evarsCatalogRaw from './evarsCatalog.json';
-import heroImage from '../assets/images/hero_evars_dark_1797086493181.jpg';
+import heroImage from '../assets/images/groupe_bouclier_cutout_1797090027551.jpg';
 import harcelementImage from '../assets/images/pillar_harcelement_1797086490944.jpg';
 import emotionsImage from '../assets/images/pillar_emotions_1797086493417.jpg';
 import neurodiversiteImage from '../assets/images/pillar_neurodiversite_1797086491470.jpg';
