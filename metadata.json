@@ -1,0 +1,8 @@
+{
+  "name": "Remix EVAR \u0026 EVARS",
+  "description": "Plateforme éditoriale modernisée consacrée à l\u0027éducation à la vie affective, relationnelle et à la sexualité, aux compétences psychosociales, à la prévention du harcèlement, aux émotions et à la neurodiversité.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
